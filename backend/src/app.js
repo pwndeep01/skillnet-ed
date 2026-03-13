@@ -8,7 +8,7 @@ const cors = require('cors')
 const app = express()
 
 app.use(cors({
-    origin: ["http://localhost:5173","https://skillnet-ayp4.vercel.app"],
+    origin: ["http://localhost:5173","https://skillnet-ed.vercel.app"],
     credentials: true,
 }))
 
