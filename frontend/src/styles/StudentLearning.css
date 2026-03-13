@@ -1,0 +1,74 @@
+.studentLearningPage{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start;
+    justify-content: center;
+    margin: 2rem;
+    gap: 1rem;
+}
+
+.courseCard {
+    height: 28rem;
+    width: 20rem;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: rgba(207, 204, 204, 0.416);
+    text-align: center;
+    padding: 25px;
+}
+
+.courseCard .cardImg {
+    height: 10rem;
+    border-radius: 20px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.courseCard .title {
+    margin: 8px;
+    font-size: 14px;
+    padding: 3px;
+    align-items: start;
+    width: 10rem;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.395);
+}
+
+.courseCard .desc {
+    font-size: 1.2rem;
+    margin: 1rem;
+    font-weight: 500;
+}
+
+.courseCard .price {
+    width: 10rem;
+    align-items: start;
+    margin: 10px;
+}
+
+.courseCard .price .priceSpan {
+    font-weight: 500;
+}
+
+.courseCard .buttonCon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.courseCard .button {
+    height: 2rem;
+    width: 9rem;
+    font-size: 1rem;
+    padding: 5px 15px;
+    border-radius: 20px;
+    background-color: rgba(81, 81, 201, 0.704);
+    margin: 5px;
+    border: none;
+    text-align: center;
+    overflow: hidden;
+}

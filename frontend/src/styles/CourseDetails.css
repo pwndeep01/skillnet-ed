@@ -1,0 +1,81 @@
+.courseDetailsPage{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px 120px;
+}
+
+.courseDetailsPage .title{
+    margin: 1rem;
+    font-size: 2.5rem;
+}
+
+.courseDetailsPage .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.courseDetailsPage .img{
+    height: 18rem;
+    width: 25rem;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-left: 20px;
+}
+
+.courseDetailsPage .price{
+    width: 100%;
+    text-align: end;
+    margin-right: 12rem;
+    padding: 20px;
+    font-size: 2rem;
+}
+
+.courseDetailsPage .price .priceSpan{
+    font-weight: 500;
+}
+
+.courseDetailsPage .desc{
+    font-size: 2.5rem;
+    font-weight: 500;
+    width: 50%;
+}
+
+.courseDetailsPage .buttonContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.courseDetailsPage .button {
+    height: 3rem;
+    width: 9rem;
+    font-size: 1.2rem;
+    padding: 5px 15px;
+    border-radius: 30px;
+    background-color: rgba(81, 81, 201, 0.704);
+    margin: 5px;
+    border: none;
+    text-align: center;
+    overflow: hidden;
+    font-weight: 500;
+}
+
+.courseDetailsPage .buttonAdmin {
+    height: 3rem;
+    width: 12rem;
+    font-size: 1.2rem;
+    padding: 5px 15px;
+    border-radius: 30px;
+    border: 2px solid rgba(81, 81, 201, 0.704);
+    margin: 5px;
+    text-align: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-weight: 500;
+}

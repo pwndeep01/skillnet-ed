@@ -1,0 +1,92 @@
+.allCoursePage {
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.courseCard {
+    height: 28rem;
+    width: 20rem;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: rgba(207, 204, 204, 0.416);
+    text-align: center;
+    padding: 25px;
+    position: relative;
+}
+
+.courseCard .cardImg {
+    height: 10rem;
+    border-radius: 20px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.courseCard .title {
+    margin: 8px;
+    font-size: 14px;
+    padding: 3px;
+    align-items: start;
+    width: 10rem;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.395);
+}
+
+.courseCard .desc {
+    height: 7rem;
+    font-size: 1rem;
+    margin: 1rem;
+    font-weight: 500;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.courseCard .price {
+    width: 10rem;
+    align-items: start;
+    margin: 10px;
+}
+
+.courseCard .price .priceSpan {
+    font-weight: 500;
+}
+
+.courseCard .buttonContainer {
+    display: flex;
+}
+
+.courseCard .button {
+    height: 2rem;
+    width: 9rem;
+    font-size: 1rem;
+    padding: 5px 15px;
+    border-radius: 20px;
+    background-color: rgba(81, 81, 201, 0.704);
+    margin: 5px;
+    border: none;
+    text-align: center;
+    overflow: hidden;
+    font-weight: 500;
+}
+
+.courseCard .buttonAdmin {
+    height: 2rem;
+    width: 9rem;
+    font-size: 1rem;
+    padding: 5px 15px;
+    font-size: 1rem;
+    padding: 5px 15px;
+    border-radius: 20px;
+    border: 2px solid rgba(81, 81, 201, 0.704);
+    margin: 5px;
+    text-align: center;
+    overflow: hidden;
+    font-weight: 500;
+}
